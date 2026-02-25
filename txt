@@ -1,0 +1,4 @@
+mongodb+srv://deveshlucky0543_db_user:IkGLssWkbmtC55U9@cluster0.tcak8w1.mongodb.net/
+
+express package : is used to create server
+mongoose package : is used to connect database and server
